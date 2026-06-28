@@ -1,0 +1,49 @@
+[
+  {
+    "content_id": "4d05522b-ae2c-4702-bebb-e30b6b03f14c",
+    "creator_id": "writer-aiken",
+    "timestamp": "2026-06-27T20:35:06.303Z",
+    "attribution": "ai",
+    "confidence": 0.62,
+    "signals": {
+      "burstiness": 0.527,
+      "llm": 0.7
+    },
+    "llm_rationale": "The text's formal tone, generic phrasing, and lack of personal touch suggest a high likelihood of AI generation, but the coherent and contextually appropriate discussion of ethical implications introduces some uncertainty, making it less than a clear AI indicator.",
+    "status": "under_review",
+    "appeals": [
+      {
+        "creator_reasoning": "This is my own original analysis; I am a non-native English speaker.",
+        "logged_at": "2026-06-27T20:35:07.223Z"
+      }
+    ]
+  },
+  {
+    "content_id": "e63c6f70-5327-40cf-99fc-145ff74d87fa",
+    "creator_id": "writer-rosa",
+    "timestamp": "2026-06-27T20:35:06.705Z",
+    "attribution": "human",
+    "confidence": 0.29,
+    "signals": {
+      "burstiness": 0.371,
+      "llm": 0.2
+    },
+    "llm_rationale": "The text features informal language, colloquial expressions, and personal opinions, which are characteristic of human writing, but the sentence structure and vocabulary are relatively simple, which could be a trait of either human or AI writing.",
+    "status": "classified",
+    "appeals": []
+  },
+  {
+    "content_id": "3c740e4b-bfc7-44c0-b5dc-1b9cc8c51449",
+    "creator_id": "writer-kim",
+    "timestamp": "2026-06-27T20:35:07.222Z",
+    "attribution": "ai",
+    "confidence": 0.62,
+    "signals": {
+      "burstiness": 0.75,
+      "llm": 0.6
+    },
+    "llm_rationale": "The text exhibits a formal tone and technical vocabulary typical of academic writing, which could be indicative of either human or AI authorship, but the sentence structure and phraseology are slightly more generic than what is often seen in human writing, suggesting a moderate likelihood of AI generation.",
+    "status": "classified",
+    "appeals": []
+  }
+]
